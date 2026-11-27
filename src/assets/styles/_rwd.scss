@@ -13,7 +13,7 @@
   #portfolio {
     header,
     section[class^="col-"] {
-      padding: 0.6em;
+      padding: 0.6rem;
     }
     //rwd-header
     header {
@@ -24,12 +24,12 @@
           width: 100%;
         }
         .hello {
-          padding: 0 4.8em 2.4em;
+          padding: 0 4.8rem 2.4rem;
         }
         .intro {
-          border-top: 0.05em solid $black;
+          border-top: 0.05rem solid $black;
           border-left: 0;
-          padding: 2em 1em;
+          padding: 2rem 1rem;
         }
       }
       section.second {
@@ -49,15 +49,15 @@
         .face {
           width: 80%;
         }
-        .work {
-          margin-bottom: 1.6rem;
+        .edu {
+          padding-bottom: 1.4rem;
         }
       }
       .col-2 {
         border: 0;
         .projects,
         .skills {
-          margin-bottom: 1.6rem;
+          padding-bottom: 1.4rem;
         }
       }
       .col-3 {
@@ -77,7 +77,7 @@
     header {
       section.first {
         .hello {
-          padding: 0 2.8em 1.2em;
+          padding: 0 2.8rem 1.2rem;
         }
       }
     }

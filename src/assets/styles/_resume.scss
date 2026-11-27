@@ -6,7 +6,7 @@
 
   section[class^="col-"] {
     width: 33.33%;
-    padding: 1.2em;
+    padding: 1.2rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -26,19 +26,19 @@
   }
 
   .extra-info {
-    font-size: 0.8em;
+    font-size: 0.8rem;
     font-style: italic;
-    line-height: 1.28em;
+    line-height: 1.28;
     text-align: right;
-    margin: 0.2rem 0 1.2rem;
+    padding: 0.2rem 0 1rem;
   }
 
   .last-extra {
-    margin-bottom: 0;
+    padding-bottom: 0;
   }
 
   p {
-    line-height: 1.44em;
+    line-height: 1.44;
   }
 
   .col-1 {
@@ -47,7 +47,7 @@
       justify-content: space-between;
       .face {
         width: 84%;
-        margin-bottom: 0.8em;
+        margin-bottom: 2rem;
       }
     }
 
@@ -57,15 +57,18 @@
       .job {
         display: flex;
         align-items: center;
-        margin: 1.2em 0;
+        padding: 0 0 0.85rem;
 
         &:last-child {
-          margin-bottom: 0;
+          padding-bottom: 0;
         }
 
         img {
           width: 20%;
-          margin-right: 0.8em;
+        }
+
+        img + p {
+          padding-left: 0.7rem;
         }
       }
 
@@ -75,9 +78,11 @@
       }
     }
 
-    .edu {
-      margin-bottom: 1.6em;
+    .work {
+      padding-bottom: 1.4rem;
+    }
 
+    .edu {
       .start {
         text-align: right;
       }
@@ -86,23 +91,28 @@
 
   .col-2 {
     flex-direction: column;
-    border-right: 0.05em solid #000;
-    border-left: 0.05em solid #000;
+    border-right: 0.05rem solid #000;
+    border-left: 0.05rem solid #000;
 
     .skills {
       .design-composition,
       .systems-interfaces {
-        margin-bottom: 1.2rem;
+        padding-bottom: 1rem;
       }
 
       .systems-interfaces {
-        margin-bottom: 0;
+        padding-bottom: 0;
+
+        &:last-child .system-interface:last-child {
+          padding-bottom: 0;
+        }
 
         .system-interface-icons {
           .system-interface {
             display: flex;
             flex-wrap: wrap;
             justify-content: flex-end;
+            padding-bottom: 0.8rem;
           }
 
           img {
@@ -111,14 +121,14 @@
           }
 
           .level {
-            font-size: 1.6em;
+            font-size: 1.6rem;
             text-align: center;
             color: #444;
-            padding-top: 0.2em;
+            padding-top: 0.2rem;
             display: inline-block;
 
             span {
-              font-size: 0.8em;
+              font-size: 0.8rem;
             }
           }
 
@@ -134,11 +144,14 @@
       .project {
         display: flex;
         align-items: center;
-        margin: 1.2rem 0;
+        padding-bottom: 1.2rem;
 
         img {
           width: 25%;
-          margin-right: 0.8rem;
+        }
+
+        img + p {
+          padding-left: 0.7rem;
         }
       }
     }
@@ -146,18 +159,18 @@
 
   .col-3 {
     .soft-skills {
-      margin-bottom: 1.6rem;
+      padding-bottom: 1.6rem;
 
       .soft-skill {
         display: flex;
         align-items: flex-start;
-        margin-bottom: 1.6rem;
+        padding-bottom: 1.6rem;
 
         img {
           width: 40px;
           height: auto;
           flex-shrink: 0;
-          margin-top: 0.2em;
+          padding-top: 0.2rem;
         }
 
         .bar-wrapper {
@@ -169,15 +182,15 @@
           left: -0.08rem;
           .bar {
             width: 100%;
-            height: 1.2em;
-            border: 0.05em solid #000;
+            height: 1.2rem;
+            border: 0.05rem solid #000;
             background: transparent;
             position: relative;
           }
 
           .pro-bar {
             position: absolute;
-            height: 1.2em;
+            height: 1.2rem;
             background: #000;
             top: 0;
             left: 0;
@@ -212,8 +225,8 @@
 
           .label-soft-skill {
             width: 100%;
-            margin: 0.4em 0;
-            font-size: 0.8em;
+            padding: 0.35rem 0;
+            font-size: 0.8rem;
             font-style: italic;
             text-align: right;
           }
@@ -243,14 +256,14 @@
     .contact,
     .extra,
     .langs {
-      margin-bottom: 1.6rem;
+      padding-bottom: 1.4rem;
     }
 
     .extra {
       .point {
         display: flex;
         gap: 0.6rem;
-        margin-bottom: 0.6rem;
+        padding-bottom: 0.8rem;
         img {
           width: 24%;
           min-width: 60px;
@@ -272,9 +285,9 @@
 
         span {
           font-weight: 500;
-          font-size: 0.8em;
-          line-height: 1.2em;
-          margin-top: 0.3em;
+          font-size: 0.8rem;
+          line-height: 1.2;
+          padding-top: 0.25rem;
         }
       }
     }
@@ -293,8 +306,8 @@
           }
 
           p {
-            font-size: 0.8em;
-            line-height: 1.2em;
+            font-size: 0.8rem;
+            line-height: 1.2;
           }
         }
       }
@@ -303,10 +316,10 @@
     .contact {
       .points {
         .point {
-          margin-bottom: 0.8em;
+          padding-bottom: 1rem;
 
           p {
-            line-height: 1em;
+            line-height: 1;
           }
         }
       }
@@ -314,15 +327,15 @@
 
     .bye {
       h4 {
-        font-size: 2em;
+        font-size: 2rem;
       }
 
       h6 {
         text-align: right;
         margin-bottom: 0;
         font-style: italic;
-        line-height: 1em;
-        margin-top: 0.8em;
+        line-height: 1;
+        margin-top: 0.8rem;
       }
     }
   }

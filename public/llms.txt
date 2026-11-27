@@ -1,8 +1,8 @@
 # Damalga
 
-> Systems builder and creative web coder based in Madrid, Spain. 7 years of front-end development experience with a background in graphic design. Focus on efficient, clean and maintainable systems: reusable components (Vue, React), pixel-perfect UI, careful DOM management, and hands-on comfort with GNU/Linux, self-hosting and networking.
+> Front-end developer & visual designer, moving into systems, based in Madrid, Spain. 10 years as a graphic designer and front-end developer. Focus on efficient, clean and maintainable systems: reusable components (Vue, React), pixel-perfect UI, careful DOM management. Now moving down the stack into systems and infrastructure, with hands-on experience in GNU/Linux, networking, self-hosting and sysadmin stuff.
 
-Damalga is the personal site of Damián — an acronym of his full name. The homepage is an interactive résumé covering education, work experience, projects, tools and interests. English is the site language; Spanish and English are spoken.
+Damalga is the personal site of Damián, an acronym of his full name. The homepage is an interactive résumé covering education, work experience, projects, tools and interests. English is the site language; Spanish and English are spoken.
 
 ## About
 
@@ -10,19 +10,20 @@ Damalga is the personal site of Damián — an acronym of his full name. The hom
 
 ## Projects
 
-- [Hackeed](https://hackeed.es): Open tech store and living lab driven by technology, economy, philosophy and curiosity
+- [Homelab](https://damalga.com/homelab): A handful of machines running the services I use every day. Rocky Linux 9 with Cockpit, Navidrome and Tailscale, OpenWrt routers with AdGuard Home and WireGuard, a Raspberry Pi 4 with Prometheus, Grafana and Loki
+- [Hackeed](https://hackeed.es): Open tech store and living lab driven by technology, economy, philosophy and curiosity. Home to Storageed (self-hosted Nextcloud) and Sepeed (privacy-focused legal assistant)
 - [Hackeed Blog](https://hackeed.es/blog): Writing on the same themes
+- [MeowRawr](https://meowrawr.org): A feline wiki and a self-hosting experiment on a Raspberry Pi with Debian, Nginx and a Cloudflare Tunnel
 - [Alcarcia](https://alcarcia.com): Electronic music artist / producer
 - [Polymorphism Records](https://polymorphismrecords.com): Electronic music record label
 
 ## Elsewhere
 
 - [GitHub](https://github.com/damalga)
-- [LinkedIn](https://linkedin.com/in/damian-a-8052ba392)
+- [LinkedIn](https://linkedin.com/in/damalga)
 - [Behance](https://www.behance.net/damalga)
-- [Bluesky](https://bsky.app/profile/alcarciandamalga.bsky.social)
-- [Reddit](https://reddit.com/user/alcarciandamalga/)
 
 ## Contact
 
 - damalga@protonmail.com
+- Based in Madrid. Open to work remotely anywhere in the EU or to relocate.

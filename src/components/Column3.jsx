@@ -45,7 +45,7 @@ function Column3() {
           <a className="link" href="https://www.figma.com" target="_blank">
             Figma
           </a>
-          , I love it because it loads in the browser so fast and it’s easy collaborate with others.
+          , I love it because it loads in the browser so fast and it’s easy to collaborate with others.
         </p>
         <h5>Video tools</h5>
         <div className="soft-skill">
@@ -150,26 +150,37 @@ function Column3() {
         <div className="points">
           <div className="email point">
             <p>
-              <b>Email:</b> damalga@protonmail.com
+              <b>Email:</b>{" "}
+              <a className="link" href="mailto:damalga@protonmail.com">
+                damalga@protonmail.com
+              </a>
+            </p>
+          </div>
+          <div className="github point">
+            <p>
+              <b>GitHub:</b>{" "}
+              <a className="link" href="https://github.com/damalga" target="_blank" rel="noopener noreferrer">
+                github.com/damalga
+              </a>
+            </p>
+          </div>
+          <div className="linkedin point">
+            <p>
+              <b>LinkedIn:</b>{" "}
+              <a className="link" href="https://linkedin.com/in/damalga" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/damalga
+              </a>
             </p>
           </div>
         </div>
+        <p className="extra-info last-extra">
+          Based in Madrid. Open to work remotely anywhere in the EU or to relocate.
+        </p>
       </div>
 
       <div className="bye topic">
         <h4>BYE!</h4>
-        <p>
-          P.S. Follow me on{" "}
-          <a className="link" href="https://bsky.app/profile/alcarciandamalga.bsky.social" target="_blank">
-            (blue)sky
-          </a>{" "}
-          or{" "}
-          <a className="link" href="https://reddit.com/user/alcarciandamalga/" target="_blank">
-            (red)dit
-          </a>
-          .<br></br>I kinda like the blue/red pill thing...<br></br>
-          Have a nice day.
-        </p>
+        <p>Have a nice day.</p>
         <h6>Damian;</h6>
       </div>
     </section>

@@ -1,8 +1,8 @@
 import alcarcia from "../assets/svgs/alcarcia.svg";
 import polymorphism from "../assets/svgs/polymorphism.svg";
-import hackeed from "../assets/svgs/hackeed.svg";
 import meowrawr from "../assets/svgs/meowrawr.svg";
 import homelab from "../assets/svgs/homelab.svg";
+import hackeed from "../assets/svgs/hackeed.svg";
 import css from "../assets/svgs/css.svg";
 import git from "../assets/svgs/git.svg";
 import bash from "../assets/svgs/bash.svg";
@@ -14,6 +14,58 @@ function Column2() {
     <section className="col-2">
       <div className="projects topic">
         <h4>PROJECTS</h4>
+        <div id="hackeed" className="hackeed project">
+          <img src={hackeed} alt="hackeed logo" />
+          <p className="bold">
+            Hackeed<br></br>
+            <span>Tech lab</span>
+            <br></br>
+            <a className="link" href="https://hackeed.es" target="_blank">
+              Website
+            </a>{" "}
+            ·{" "}
+            <Link className="link" to="/hackeed">
+              About
+            </Link>
+          </p>
+        </div>
+        <p className="first extra-info">
+          Open tech store and living lab driven by technology, economy, philosophy and curiosity. Came for the
+          e-commerce, stayed for the self-hosting, VPS servers and privacy tools.
+        </p>
+        <div className="homelab project">
+          <img src={homelab} alt="homelab logo" />
+          <p className="bold">
+            Homelab<br></br>
+            <span>Personal infrastructure</span>
+            <br></br>
+            <Link className="link" to="/homelab">
+              Description
+            </Link>
+          </p>
+        </div>
+        <p className="extra-info">
+          A handful of machines, each with its own name, running the services I use every day. Prologue, three chapters
+          and an epilogue.
+        </p>
+        <div className="meowrawr project">
+          <img src={meowrawr} alt="meowrawr logo" />
+          <p className="bold">
+            MeowRawr<br></br>
+            <span>Feline wiki</span>
+            <br></br>
+            <a className="link" href="https://meowrawr.org" target="_blank">
+              Website
+            </a>{" "}
+            ·{" "}
+            <Link className="link" to="/meowrawr">
+              About
+            </Link>
+          </p>
+        </div>
+        <p className="extra-info">
+          A feline wiki and a self-hosting experiment. 2 loves in 1 place: Cats and a Raspberry Pi serving a website.
+        </p>
         <div className="alcarcia music project">
           <img src={alcarcia} alt="alcarcia logo" />
           <p className="bold">
@@ -48,61 +100,35 @@ function Column2() {
           Both projects take electronic music as their starting point. I collect vinyls and I'm fascinated by synths,
           drum machines and basically any gadget or device that makes noise.
         </p>
-        <div className="hackeed project">
-          <img src={hackeed} alt="hackeed logo" />
-          <p className="bold">
-            Hackeed<br></br>
-            <span>E-commerce</span>
-            <br></br>
-            <a className="link" href="https://hackeed.es" target="_blank">
-              Website
-            </a>{" "}
-            ·{" "}
-            <Link className="link" to="/hackeed">
-              About
-            </Link>
-          </p>
-        </div>
-        <p className="first extra-info">
-          Open tech store and living lab driven by technology, economy, philosophy and curiosity.
-        </p>
-        <div className="meowrawr project">
-          <img src={meowrawr} alt="meowrawr logo" />
-          <p className="bold">
-            MeowRawr<br></br>
-            <span>Feline wiki</span>
-            <br></br>
-            <a className="link" href="https://meowrawr.org" target="_blank">
-              Website
-            </a>{" "}
-            ·{" "}
-            <Link className="link" to="/meowrawr">
-              About
-            </Link>
-          </p>
-        </div>
-        <p className="extra-info">
-          A feline wiki and a self-hosting experiment. 2 loves in 1 place: Cats and a Raspberry Pi serving a website.
-        </p>
-        <div className="homelab project">
-          <img src={homelab} alt="homelab logo" />
-          <p className="bold">
-            Homelab<br></br>
-            <span>Personal infrastructure</span>
-            <br></br>
-            <Link className="link" to="/homelab">
-              Description
-            </Link>
-          </p>
-        </div>
-        <p className="extra-info">
-          A handful of machines, each with its own name, running the services I use every day. Prologue, three chapters
-          and an epilogue.
-        </p>
       </div>
 
       <div className="skills topic">
         <h4>SKILLS</h4>
+        <div className="systems-interfaces">
+          <div className="system-interface-icons">
+            <div className="system-interface">
+              <img src={bash} alt="bash cli command line interface linux tui terminal user interface rust cargo" />
+              <p className="text">
+                <a className="link" href="https://www.gnu.org/software/bash/" target="_blank">
+                  Bash
+                </a>{" "}
+                really fascinates me and combining it with CLI tools to do more complex tasks drives me crazy. I work
+                comfortably in GNU/Linux and the terminal.
+              </p>
+              <p className="extra-info">
+                I use{" "}
+                <a className="link" href="https://www.openwrt.org/" target="_blank">
+                  OpenWrt
+                </a>{" "}
+                routers, VPS servers and{" "}
+                <a className="link" href="https://www.raspberrypi.com/" target="_blank">
+                  Raspberry Pis
+                </a>{" "}
+                to self-host, digging into VPNs, DNS, Docker, Nginx, Cloudflare Tunnels and how TCP/IP works.
+              </p>
+            </div>
+          </div>
+        </div>
         <div className="design-composition">
           <h5>Design and Composition</h5>
           <p>
@@ -185,29 +211,8 @@ function Column2() {
                 </a>
                 .
               </p>
-              <p className="extra-info">
-                I still value going to the source and understanding what each line does before anything.
-              </p>
-            </div>
-            <div className="system-interface">
-              <img src={bash} alt="bash cli command line interface linux tui terminal user interface rust cargo" />
-              <p className="text">
-                <a className="link" href="https://www.gnu.org/software/bash/" target="_blank">
-                  Bash
-                </a>{" "}
-                really fascinates me and combining it with CLI tools to do more complex tasks drives me crazy. I work
-                comfortably in GNU/Linux and the terminal.
-              </p>
               <p className="extra-info last-extra">
-                I use{" "}
-                <a className="link" href="https://www.openwrt.org/" target="_blank">
-                  OpenWrt
-                </a>{" "}
-                routers and{" "}
-                <a className="link" href="https://www.raspberrypi.com/" target="_blank">
-                  Raspberry Pis
-                </a>{" "}
-                to self-host, digging into VPNs, DNS, Docker and how TCP/IP works underneath.
+                I still value going to the source and understanding what each line does before anything.
               </p>
             </div>
           </div>

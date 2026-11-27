@@ -70,7 +70,34 @@ function Hackeed() {
               >
                 Github
               </a>{" "}
-              you'll find the base it was built on so you can do it yourself.
+              you'll find the base it was built on so you can do it yourself. The lab also runs its own{" "}
+              <a
+                href="https://hackeed.es/services"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Hackeed services"
+              >
+                services
+              </a>
+              :{" "}
+              <a
+                href="https://hackeed.es/services/sepeed"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Sepeed - Privacy-focused legal assistant"
+              >
+                Sepeed
+              </a>{" "}
+              (privacy-focused legal assistant) and{" "}
+              <a
+                href="https://hackeed.es/services/storageed"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Storageed - Self-hosted Nextcloud"
+              >
+                Storageed
+              </a>{" "}
+              (self-hosted Nextcloud).
             </p>
 
             <p>

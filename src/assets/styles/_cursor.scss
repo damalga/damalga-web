@@ -22,15 +22,15 @@ a {
     pointer-events: none;
     z-index: 10000;
     :hover {
-        --size: 2em;
-        border: 0.05em solid $blue;
+        --size: 2rem;
+        border: 0.05rem solid $blue;
     }
     &--large {
-        --size: 2em;
-        border: 0.05em solid $blue;
+        --size: 2rem;
+        border: 0.05rem solid $blue;
     }
     &--small {
-        --size: 0.5em;
+        --size: 0.5rem;
         background: $blue;
         transform: translate(-50%, -50%);
     }
