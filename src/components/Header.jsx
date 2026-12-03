@@ -6,7 +6,7 @@ function Header() {
       <section className="first">
         <div className="hello">
           <h1>
-            <span className="visually-hidden">Damalga - Visual Designer, Web Developer & Systems, Madrid</span>
+            <span className="visually-hidden">Damalga - Web Developer, Systems, Madrid</span>
             <img src={hello} alt="" aria-hidden="true" />
           </h1>
         </div>
